@@ -1,0 +1,35 @@
+{
+  "name": "gc-parser-asciidoc",
+  "author": "Silberengel",
+  "company": "GitCitadel",
+  "version": "0.1.0",
+  "description": "Basic AsciiDoc parser and kind 30040 publication helper for Nostr",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:integration": "RUN_INTEGRATION=1 vitest run src/integration.test.ts",
+    "test:integration:record": "RECORD_FIXTURES=1 RUN_INTEGRATION=1 vitest run src/integration.test.ts"
+  },
+  "keywords": [
+    "nostr",
+    "asciidoc",
+    "parser",
+    "30040",
+    "publication",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "nostr-tools": "^2.23.3",
+    "typescript": "^5.3.0",
+    "vitest": "^2.0.0"
+  }
+}
